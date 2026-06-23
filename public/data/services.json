@@ -1,0 +1,58 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "name": "Masszázs",
+      "icon": "🪷",
+      "items": [
+        { "name": "Relaxációs masszázs (60 perc)", "price": 12000 },
+        { "name": "Relaxációs masszázs (90 perc)", "price": 16000 }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Manikűr",
+      "icon": "💅",
+      "items": [
+        { "name": "Klasszikus manikűr", "price": 5000 },
+        { "name": "Francia manikűr", "price": 6500 }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Géllakk",
+      "icon": "✨",
+      "items": [
+        { "name": "Géllakk (kéz)", "price": 7000 },
+        { "name": "Géllakk (láb)", "price": 7500 }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Körömépítés",
+      "icon": "💎",
+      "items": [
+        { "name": "Zselés körömépítés", "price": 12000 },
+        { "name": "Porcelán körömépítés", "price": 14000 }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Pedikűr",
+      "icon": "🦶",
+      "items": [
+        { "name": "Klasszikus pedikűr", "price": 7000 },
+        { "name": "Spa pedikűr", "price": 9000 }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Szempilla",
+      "icon": "👁️",
+      "items": [
+        { "name": "Klasszikus szempilla", "price": 8000 },
+        { "name": "Volumen szempilla", "price": 12000 }
+      ]
+    }
+  ]
+}
