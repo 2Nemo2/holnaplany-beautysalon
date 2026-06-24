@@ -171,6 +171,24 @@ export default function Contact() {
           </div>
         </div>
         {/* Footer */}
+        {/* Google Maps */}
+        <div
+          className="mt-10 rounded-2xl overflow-hidden shadow-md"
+          style={{ border: "1px solid rgba(200,132,122,0.2)" }}
+        >
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4588.147986491693!2d19.054989077467848!3d47.489530996052835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4741dc45165b664b%3A0xa2953aaaa72ba42b!2sBudapest%2C%20Veres%20P%C3%A1ln%C3%A9%20u.%2032%2C%201052!5e1!3m2!1shu!2shu!4v1782303339840!5m2!1shu!2shu"
+            allowfullscreen=""
+            referrerpolicy="strict-origin-when-cross-origin"
+            width="100%"
+            height="300"
+            style={{ border: 0 }}
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            title="Holnaplány Beautysalon térkép"
+          ></iframe>
+        </div>
         <p className="text-center mt-12 text-sm" style={{ color: "#c8847a" }}>
           © {new Date().getFullYear()} Holnaplány Beautysalon · Minden jog
           fenntartva
