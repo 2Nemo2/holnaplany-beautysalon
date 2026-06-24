@@ -23,3 +23,7 @@ h1, h2, h3 {
 .font-script {
   font-family: var(--font-great-vibes);
 }
+
+[id]{
+  scroll-margin-top: 80px;
+}

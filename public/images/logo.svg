@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+	<defs>
+		<linearGradient id="roseGold" x1="0%" y1="0%" x2="100%" y2="100%">
+			<stop offset="0%" style="stop-color:#d4956a;stop-opacity:1"/>
+			<stop offset="50%" style="stop-color:#c8847a;stop-opacity:1"/>
+			<stop offset="100%" style="stop-color:#a0524a;stop-opacity:1"/>
+		</linearGradient>
+	</defs>
+	<!-- H betű -->
+	<text x="8" y="90" font-family="Georgia, serif" font-size="90" font-weight="700" fill="url(#roseGold)" letter-spacing="-2">H</text>
+	<!-- P betű - kicsit lejjebb és átfedő -->
+	<text x="52" y="95" font-family="Georgia, serif" font-size="75" font-weight="700" fill="url(#roseGold)" opacity="0.85">P</text>
+	<!-- Dekoratív vonal alul -->
+	<line
+	x1="10" y1="105" x2="110" y2="105" stroke="url(#roseGold)" stroke-width="1.5"/>
+	<!-- Kis szív -->
+	<text x="52" y="118" font-family="serif" font-size="10" fill="#c8847a" text-anchor="middle">♥️</text>
+</svg>
